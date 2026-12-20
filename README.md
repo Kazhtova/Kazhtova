@@ -1,6 +1,6 @@
 <div align="center">
 <p align="center">
-  <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" alt="Resume Wave" />
+  <img src="https://www.gitskins.com/api/section/wordmark?username=kazhtova&theme=github-dark&style=aura&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145176805%3Fu%3D2b8cd1ddeee77186f8aa25b73f1728c27d68d558%26v%3D4&v=showcase-wordmark-2&pv=mZxNdiLp4Hwt2DYx" alt="Kazhtova Wordmark" />
 </p>
 
   <h3>Backend - DevOps Engineer</h3>
