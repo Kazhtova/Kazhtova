@@ -2,7 +2,7 @@
 <p align="center">
   <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" alt="Resume Wave" />
 </p>
-<!--  -->
+
   <h3>Backend - DevOps Engineer</h3>
   
   <em>Pembelajar Seumur Hidup & continuous mastery</em>
